@@ -22,4 +22,4 @@ End-to-end ML pipelines: EDA, feature engineering, model comparison, and evaluat
 
 ## Contact
 
-[Your LinkedIn] · [Email] (divya.s25@gmail.com)
+[Email] (divya.s25@gmail.com)
