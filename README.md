@@ -4,7 +4,7 @@ I am Divya S, currently pursuing a diploma in Data Science at Indian Institute o
 
 I have been building my skills in Python, SQL, Excel, and Power BI, AWS, Prompt Engineering and enjoy working on projects that involve data analysis, visualization, and business intelligence. I am continuously learning and exploring new techniques to strengthen my analytical and technical abilities.
 
-I am a motivated and detail-oriented individual, eager to apply my knowledge to real-world challenges and grow in the field of Data Management.
+I am a motivated and detail-oriented individual, eager to apply my knowledge to real-world challenges and grow in the field of Artificial Intelligence & Data Science.
 
 ## Sections
 
