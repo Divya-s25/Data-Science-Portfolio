@@ -8,10 +8,8 @@ I am a motivated and detail-oriented individual, eager to apply my knowledge to 
 
 ## Sections
 
-### 📊 [Data Analytics](./data-analytics/)
-Dashboards and analysis using Power BI and Excel — business-facing insights and reporting.
 
-### 🤖 [Machine Learning](./machine-learning/)
+### 🤖 [Machine Learning](./ML/)
 End-to-end ML pipelines: EDA, feature engineering, model comparison, and evaluation on Kaggle competition datasets.
 
 ## Skills
